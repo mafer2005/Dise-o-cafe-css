@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+header,footer{
+    height: 80px;
+    background-color: lightcoral;
+    border: 2px dashed black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+#contenido{
+    display: flex;
+    flex: 1;/*El elemento crece para ocupar espacio sobrante.*/
+    border-left: 2px dashed black;
+    border-right: 2px dashed black;
+}
+
+aside {
+    background-color: brown;
+    flex: 0 0 200px; /* grow:0, shrink:0, basis:200px =*/
+    border-right: 2px dashed black;
+    border-bottom: 2px dashed black;
+    padding: 20px;
+    color: white;
+}
+
+main {
+    background-color: rgb(42, 165, 52);
+    flex: 1 1 auto; /* Flexible: crece y se ajusta */
+    padding: 20px;
+    color: white;
+}
+
+footer {
+    background-color: lightgoldenrodyellow;
+}
+
+/*flex-grow: 0 → NO crecerá aunque haya espacio libre
+
+flex-shrink: 0 → NO se hará más pequeño aunque falte espacio
+
+flex-basis: 200px → Tendrá un ancho base de 200px
+
+
+flex-grow: 1;
+flex-shrink: 1;
+flex-basis: auto;
+
+
+*
+
+
+
+
+/
